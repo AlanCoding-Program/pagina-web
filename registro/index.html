@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+<body>
+    <div id="div1">
+        <form>
+            <h1>Registro</h1>
+            <div class="contenido">
+                <label for="user"></label>
+                <input type="text" id="user" pattern="[a-z]{3,12}" placeholder="Usuario">
+            </div>
+            
+            <div class="contenido">
+                <label for="contraseña"></label>
+                <input type="text" id="contra" pattern="[A-Za-z0-9\s\-@!#$%]{4,20}" placeholder="Contraseña">
+            </div>
+            
+            <button class="registrate" type="submit" >Crear cuenta</button>
+
+            <a href="" onclick="cambiarVisibilidad('div1', 'div2'); return false;" class="link">loguearse</a>
+        </form>
+    </div>
+    
+    <div hidden id="div2">
+        <form>
+            <h1>Login</h1>
+            <div class="contenido">
+                <label for="user"></label>
+                <input type="text" id="userlogin" pattern="[a-z]{3,12}" placeholder="Usuario">
+            </div>
+            
+            <div class="contenido">
+                <label for="contraseña"></label>
+                <input type="password" id="contralogin" pattern="[A-Za-z0-9\s\-@!#$%]{4,20}" placeholder="Contraseña">
+            </div>
+
+            <button class="logueate" type="submit" >acceder</button>
+        </form>
+
+    </div>
+        
+    <script src="node.js"></script>
+</body>
+</html>

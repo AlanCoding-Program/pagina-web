@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="home.css">
+    <title>Document</title>
+</head>
+<body>
+    <div class="menu">
+        <img src="imagenes/Snake_logo.png" class="logo">
+        <a href="../juego.html" class="juego">Juego</a>
+    </div>
+
+    <div class="contenedor">
+
+        <h1 class="titulo_principal">Snake el Juego que Recorrio el Mundo</h1>
+
+        <img src="imagenes/Snake-foto-introduccion.jpg" class="imagen-introduccion">
+        
+        <p>El juego Snake es un clásico que ha dejado una huella imborrable en la historia de los videojuegos.
+            Su concepto es sencillo: controlar una serpiente que crece cada vez que come un elemento en la pantalla,
+            pero con una dificultad creciente a medida que la serpiente se alarga y el espacio en el que se mueve se reduce.
+            Este juego, que en su versión más famosa llegó de la mano de los teléfonos móviles Nokia, ha entretenido a millones
+            de personas en todo el mundo desde finales de los años 90.</p>
+
+        <h2 class="titulo-secundario">Origenes de Snake</h2>
+
+        <p>Como muchos de los juegos retro que conocemos Snake comenzó en la sala de juegos.
+         Ya sabes, esos lugares que tenían toneladas de juegos que funcionan con monedas para que los jugadores jugaran.</p>
+
+         <img src="imagenes/blockade.jpg" class="imagen-blockade">
+
+        <p>Sin embargo, curiosamente, la primera versión de Snake en realidad no se llamaba Snake.
+         Era un juego muy similar llamado Blockade.
+         Blockade fue creado por el fabricante de juegos Gremlin, una empresa de juegos con sede en San Diego.
+         Publicaron el juego en 1976, justo cuando salió por primera vez otro juego famoso, Atari Breakout.</p>
+
+         <h2 class="titulo-secundario">La Era de la Calculadora</h2>
+
+         <p>Blockade fue solo el primero del género Snake-game.
+         Más tarde, muchos otros juegos comenzaron a publicarse con una estructura similar.
+         A medida que estos juegos de Snake comenzaron a ganar popularidad, se abrieron paso en una plataforma inesperada: las calculadoras gráficas.
+         Con su diseño simple y su estilo de juego de 8 bits, era perfecto para las sencillas calculadoras gráficas de Texas Instruments.</p>
+
+         <img src="imagenes/snake-calculadora.jpg" class="imagen-calculadora">
+
+         <h2 class="titulo-secundario">Viralizacion en Nokia</h2>
+
+         <p>1997 es cuando ocurrió uno de los momentos históricos más icónicos de Snake.
+         Snake fue programado en el teléfono Nokia 6110, el ladrillo indestructible que podía hacer llamadas.
+         En un momento de la historia, Snake se incorporó a 350 millones de teléfonos Nokia individuales.
+         Probablemente no hace falta decir que esto fue enorme para Snake.
+         Millones de personas en todo el mundo jugaban a Snake e intentaban superar a sus amigos con una nueva puntuación más alta</p>
+
+         <img src="imagenes/snake-nokia.jpg" class="imagen-nokia">
+
+         <h2 class="titulo-secundario">Snake Game</h2>
+
+         <p>A continuacion te presentare una version de navegador de snake para que revivas viejos y empolvados recuerdos.</p>
+
+         <img src="imagenes/snake-game-opencv-python.png" class="imagen-juego">
+
+         <button type="submit" class="boton-juego">Pruebalo Ahora</button>
+
+         <h2 class="titulo-secundario">Gradecimiento</h2>
+
+         <p>Gracias por haber visitado este humilde sitio web de un programador junior.
+         Espero que hayas disfrutado de tu experiencia aqui, como agradecimiento deseo poder decirte el clima en tu localidad.
+        Coloca la Latitud y Longitud de tu zona para dar una respuesta exacta.</p>
+
+        <div>
+            <div class="contenedor-inputs">
+                <input type="number" class="latitud" placeholder="Latitud">
+                <input type="number" class="longitud" placeholder="Longitud">
+                <button onclick="respuesta()" class="boton-clima">Buscar</button>
+            </div>
+            
+            <div id="contenedorClima" class="cont-api" hidden>
+
+            </div>
+        </div>
+
+
+    </div>
+
+
+    <script src="home.js"></script>
+</body>
+</html>
